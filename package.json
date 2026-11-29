@@ -1,27 +1,29 @@
 {
   "name": "tresbros.com",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
   "description": "Everything having to do with tresbros",
-  "main": "index.js",
+  "engines": {
+    "node": ">=20.13.0"
+  },
   "scripts": {
-    "start": "gulp",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node scripts/dev.mjs",
+    "start": "npm run dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check": "node scripts/check.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Kiricon/tresbros.com.git"
   },
-  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/Kiricon/tresbros.com/issues"
   },
   "homepage": "https://github.com/Kiricon/tresbros.com#readme",
-  "dependencies": {
-    "browser-sync": "^2.18.12",
-    "gulp": "^3.9.1",
-    "gulp-cached": "^1.1.1",
-    "gulp-clean-css": "^3.4.2",
-    "gulp-ruby-sass": "^2.1.1"
+  "devDependencies": {
+    "sass": "^1.86.0"
   }
 }

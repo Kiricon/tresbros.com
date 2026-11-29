@@ -1,5 +1,7 @@
-**/.DS_Store
-node_modules
-**/.sass-cache
-**/*.scssc
+node_modules/
+dist/
+.firebase/
 .DS_Store
+**/.DS_Store
+**/.sass-cache/
+**/*.scssc
